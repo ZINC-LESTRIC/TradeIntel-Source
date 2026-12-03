@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+.pnp
+.pnp.js
+
+# Build / cache
+frontend/build/
+frontend/dist/
+.cache/
+*.pyc
+__pycache__/
+*.pyo
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Env & secrets
+.env
+.env.local
+.env.*.local
+*.pem
+secrets/
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+Thumbs.db
+
+# Logs & test
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+coverage/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Misc
+*.log
+.emergent/
